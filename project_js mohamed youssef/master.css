@@ -1,0 +1,160 @@
+body {
+  background-color: black;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+.nav ul li {
+  margin: 15px 20px;
+
+  color: white;
+  display: inline-block;
+}
+.nav ul li a {
+  font-family: cursive;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 30px;
+  text-decoration: none;
+  color: White;
+}
+.nav ul li a:hover {
+  text-decoration: none;
+  color: White;
+  background-color: green;
+}
+.nav ul span {
+  width: 200px;
+}
+.info {
+  display: flex;
+  justify-content: space-around;
+  color: white;
+}
+.info pre {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-weight: 800;
+  font-size: 60px;
+}
+.info img {
+  width: 400px;
+  margin: 50px 0;
+}
+.buttons {
+  display: flex;
+  justify-content: space-around;
+}
+.buttons button {
+  border: 2px solid white;
+  padding: 28px 122px;
+  margin: 20px 0;
+  background-color: transparent;
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+}
+.buttons button:hover {
+  background-color: #003d80;
+}
+
+.product-body {
+  margin: 0 20px;
+  background-color: white;
+}
+
+.product-body h1 {
+  text-align: center;
+  padding: 50px 0;
+}
+.product {
+  margin: 10px 20px;
+  border: 2px dotted grey;
+  display: flex;
+
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 5px;
+}
+.name-price p {
+  font-weight: bold;
+  color: red;
+  font-size: 24px;
+}
+.product-info {
+  margin-left: 50px;
+  margin-right: 45px;
+}
+.product img {
+  width: 300px;
+  border-radius: 12px;
+}
+.product-description {
+  width: 500px;
+  height: 100px;
+  overflow: auto;
+  font-size: 14px;
+}
+.product-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 20px;
+}
+.product-buttons span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 40px;
+  margin-right: 10px;
+  background-color: #eee;
+  border: 1px dotted #eee;
+  border-collapse: collapse;
+}
+.product-buttons button {
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 60px;
+  border-radius: 8px;
+}
+.product-buttons button:hover {
+  background-image: linear-gradient(135deg, #667eea, #764ba2);
+}
+.separator {
+  height: 10px;
+}
+.view-more {
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+}
+
+.scroll-div {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  position: fixed;
+  bottom: 5%;
+  right: 5%;
+  background-image: linear-gradient(135deg, #667eea, #764ba2);
+
+  text-align: center;
+  line-height: 90px;
+}
+.scroll-div:hover {
+  transform: scale(1.5);
+  transition: 500ms linear transform;
+}
+.scroll-div img {
+  height: 40px;
+  width: 40px;
+}
